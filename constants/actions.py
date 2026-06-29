@@ -1,0 +1,19 @@
+from enum import Enum
+
+
+class Action(str, Enum):
+    CHAT = "CHAT"
+
+    UNKNOWN = "UNKNOWN"
+
+    OPEN_YOUTUBE = "OPEN_YOUTUBE"
+
+    OPEN_GOOGLE = "OPEN_GOOGLE"
+
+    SEARCH_GOOGLE = "SEARCH_GOOGLE"
+
+    OPEN_APPLICATION = "OPEN_APPLICATION"
+
+    GET_TIME = "GET_TIME"
+
+    EXIT = "EXIT"
